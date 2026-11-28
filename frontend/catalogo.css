@@ -1,0 +1,167 @@
+/* 1. Paleta Dark Quente do Food in Box */
+:root {
+  --bg-primary: #120E0C;
+  --surface: #1E1714;
+  --surface-input: #2B211C;
+  --primary: #F97316;
+  --text-primary: #FAF5F0;
+  --text-secondary: #B8A99A;
+  --border: rgba(250, 245, 240, 0.12);
+}
+
+/* 2. Reset básico */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Inter', sans-serif;
+}
+
+body {
+  background-color: var(--bg-primary);
+  color: var(--text-primary);
+  min-height: 100vh;
+}
+
+/* 3. Barra do Topo (Flexbox coloca a logo na esquerda e "Sair" na direita) */
+.topbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 1rem 1.5rem;
+  background-color: var(--surface);
+  border-bottom: 1px solid var(--border);
+}
+
+.brand {
+  font-family: 'Sora', sans-serif;
+  font-size: 1.4rem;
+}
+
+.brand span {
+  color: var(--primary);
+}
+
+.endereco {
+  font-size: 0.85rem;
+  color: var(--text-secondary);
+  margin-top: 0.2rem;
+}
+
+.btn-sair {
+  background-color: var(--surface-input);
+  color: var(--text-primary);
+  text-decoration: none;
+  padding: 0.5rem 1rem;
+  border-radius: 9999px;
+  border: 1px solid var(--border);
+  font-size: 0.85rem;
+}
+
+.btn-sair:hover {
+  border-color: var(--primary);
+}
+
+/* 4. Área Principal centralizada */
+.conteudo {
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 1.5rem;
+}
+
+/* 5. Barra de Busca */
+.campo-busca {
+  width: 100%;
+  background-color: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 14px;
+  padding: 0.9rem 1.1rem;
+  color: var(--text-primary);
+  font-size: 0.95rem;
+  outline: none;
+}
+
+.campo-busca:focus {
+  border-color: var(--primary);
+}
+/* Categorias lado a lado */
+.categorias {
+  display: flex;
+  gap: 0.6rem;
+  margin: 1.2rem 0 1.6rem;
+  flex-wrap: wrap;
+}
+
+.cat-btn {
+  background-color: var(--surface);
+  color: var(--text-secondary);
+  border: 1px solid var(--border);
+  padding: 0.55rem 1rem;
+  border-radius: 9999px;
+  cursor: pointer;
+  font-size: 0.9rem;
+}
+
+.cat-btn.ativo,
+.cat-btn:hover {
+  background-color: var(--primary);
+  color: var(--text-primary);
+  border-color: var(--primary);
+}
+
+/* Título e Grade de Restaurantes */
+.titulo-secao {
+  font-family: 'Sora', sans-serif;
+  font-size: 1.2rem;
+  margin-bottom: 1rem;
+}
+
+.lista-restaurantes {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+  gap: 1rem;
+}
+
+/* Card de Restaurante */
+.card {
+  background-color: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 16px;
+  overflow: hidden;
+  cursor: pointer;
+  transition: transform 0.2s, border-color 0.2s;
+}
+
+.card:hover {
+  transform: translateY(-4px);
+  border-color: var(--primary);
+}
+
+.card-capa {
+  height: 100px;
+  background: linear-gradient(135deg, #2B211C, #3B2314);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 2.8rem;
+}
+
+.card-info {
+  padding: 1rem;
+}
+
+.card-info h3 {
+  font-family: 'Sora', sans-serif;
+  margin-bottom: 0.3rem;
+}
+
+.card-detalhe {
+  font-size: 0.85rem;
+  color: var(--text-secondary);
+  margin-bottom: 0.6rem;
+}
+
+.card-rodape {
+  font-size: 0.82rem;
+  color: #F59E0B;
+}

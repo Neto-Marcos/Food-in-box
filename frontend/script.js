@@ -15,4 +15,8 @@ form.addEventListener('submit', (e) => {
 
   mensagem.textContent = `Bem-vindo(a), ${identificador}!`;
   mensagem.className = 'mensagem sucesso';
+
+  setTimeout(() => {
+    window.location.href = 'catalogo.html';
+  }, 800);
 });

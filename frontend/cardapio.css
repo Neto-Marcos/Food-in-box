@@ -1,0 +1,219 @@
+/* 1. Paleta Dark Quente do Food in Box */
+:root {
+  --bg-primary: #120E0C;
+  --surface: #1E1714;
+  --surface-input: #2B211C;
+  --primary: #F97316;
+  --primary-hover: #EA580C;
+  --accent: #F59E0B;
+  --text-primary: #FAF5F0;
+  --text-secondary: #B8A99A;
+  --border: rgba(250, 245, 240, 0.12);
+}
+
+/* 2. Reset básico */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Inter', sans-serif;
+}
+
+body {
+  background-color: var(--bg-primary);
+  color: var(--text-primary);
+  min-height: 100vh;
+  padding-bottom: 90px; /* espaço para a barra fixa do carrinho não tampar o último prato */
+}
+
+/* 3. Barra do Topo */
+.topbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 1rem 1.5rem;
+  background-color: var(--surface);
+  border-bottom: 1px solid var(--border);
+}
+
+.btn-voltar {
+  background-color: var(--surface-input);
+  color: var(--text-primary);
+  text-decoration: none;
+  padding: 0.5rem 1rem;
+  border-radius: 9999px;
+  border: 1px solid var(--border);
+  font-size: 0.85rem;
+}
+
+.btn-voltar:hover {
+  border-color: var(--primary);
+}
+
+.brand {
+  font-family: 'Sora', sans-serif;
+  font-size: 1.3rem;
+}
+
+.brand span {
+  color: var(--primary);
+}
+
+/* 4. Área Principal */
+.conteudo {
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 1.5rem;
+}
+
+/* 5. Cabeçalho do Restaurante */
+.restaurante-info {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  background-color: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 16px;
+  padding: 1.2rem;
+  margin-bottom: 1.8rem;
+}
+
+.restaurante-icone {
+  width: 68px;
+  height: 68px;
+  border-radius: 14px;
+  background: linear-gradient(135deg, #2B211C, #3B2314);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 2.2rem;
+  flex-shrink: 0;
+}
+
+.restaurante-info h2 {
+  font-family: 'Sora', sans-serif;
+  font-size: 1.35rem;
+  margin-bottom: 0.25rem;
+}
+
+.detalhe {
+  font-size: 0.88rem;
+  color: var(--text-secondary);
+  margin-bottom: 0.35rem;
+}
+
+.avaliacao {
+  font-size: 0.85rem;
+  color: var(--accent);
+}
+
+/* 6. Lista de Pratos */
+.titulo-secao {
+  font-family: 'Sora', sans-serif;
+  font-size: 1.2rem;
+  margin-bottom: 1rem;
+}
+
+.lista-pratos {
+  display: flex;
+  flex-direction: column;
+  gap: 0.9rem;
+}
+
+.prato {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  background-color: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 16px;
+  padding: 1rem 1.2rem;
+  transition: border-color 0.2s;
+}
+
+.prato:hover {
+  border-color: var(--primary);
+}
+
+.prato-info h4 {
+  font-family: 'Sora', sans-serif;
+  font-size: 1rem;
+  margin-bottom: 0.3rem;
+}
+
+.prato-desc {
+  font-size: 0.85rem;
+  color: var(--text-secondary);
+  margin-bottom: 0.5rem;
+}
+
+.prato-preco {
+  font-weight: 600;
+  color: var(--accent);
+  font-size: 0.95rem;
+}
+
+.btn-add {
+  background-color: var(--surface-input);
+  color: var(--text-primary);
+  border: 1px solid var(--primary);
+  padding: 0.55rem 1rem;
+  border-radius: 9999px;
+  cursor: pointer;
+  font-size: 0.85rem;
+  font-weight: 600;
+  white-space: nowrap;
+  transition: background-color 0.2s;
+}
+
+.btn-add:hover {
+  background-color: var(--primary);
+}
+
+/* 7. Barra Fixa do Carrinho */
+.barra-carrinho {
+  position: fixed;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  background-color: var(--surface);
+  border-top: 1px solid var(--border);
+  padding: 0.9rem 1.5rem;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+}
+
+.carrinho-info {
+  display: flex;
+  flex-direction: column;
+}
+
+.carrinho-info span {
+  font-size: 0.82rem;
+  color: var(--text-secondary);
+}
+
+.carrinho-info strong {
+  font-family: 'Sora', sans-serif;
+  font-size: 1.15rem;
+  color: var(--text-primary);
+}
+
+.btn-finalizar {
+  background-color: var(--primary);
+  color: var(--text-primary);
+  border: none;
+  padding: 0.75rem 1.4rem;
+  border-radius: 12px;
+  font-size: 0.95rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background-color 0.2s;
+}
+
+.btn-finalizar:hover {
+  background-color: var(--primary-hover);
+}

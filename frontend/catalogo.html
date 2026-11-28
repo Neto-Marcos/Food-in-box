@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Food in Box - Catálogo</title>
+  <link rel="stylesheet" href="catalogo.css">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Sora:wght@600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+  <header class="topbar">
+    <div>
+      <h1 class="brand">Food <span>in Box</span></h1>
+      <p class="endereco">📍 Setor Laranja • Rua D • Box 184</p>
+    </div>
+    <a href="index.html" class="btn-sair">Sair</a>
+  </header>
+
+  <main class="conteudo">
+    <input
+      type="text"
+      id="busca"
+      class="campo-busca"
+      placeholder="🔍 Buscar restaurante ou prato..."
+    >
+
+    <!-- Botões de Categoria -->
+    <div class="categorias">
+      <button class="cat-btn ativo" data-categoria="Todos">🍽️ Todos</button>
+      <button class="cat-btn" data-categoria="Almoço">🍛 Almoço</button>
+      <button class="cat-btn" data-categoria="Lanches">🍔 Lanches</button>
+      <button class="cat-btn" data-categoria="Bebidas">🥤 Bebidas</button>
+      <button class="cat-btn" data-categoria="Sobremesas">🍰 Sobremesas</button>
+    </div>
+
+    <!-- Lista de Restaurantes -->
+    <h2 class="titulo-secao">Restaurantes no Moda Center</h2>
+
+    <div class="lista-restaurantes">
+      <article class="card" data-categoria="Almoço">
+        <div class="card-capa">🍛</div>
+        <div class="card-info">
+          <h3>Sabor do Sertão</h3>
+          <p class="card-detalhe">Almoço • Setor Laranja • Box 120</p>
+          <p class="card-rodape">⭐ 4.9 • ⏱ 15-25 min • Entrega R$ 3,00</p>
+        </div>
+      </article>
+
+      <article class="card" data-categoria="Lanches">
+        <div class="card-capa">🍔</div>
+        <div class="card-info">
+          <h3>Moda Burger</h3>
+          <p class="card-detalhe">Lanches • Setor Azul • Loja 45</p>
+          <p class="card-rodape">⭐ 4.8 • ⏱ 20-30 min • Entrega R$ 4,00</p>
+        </div>
+      </article>
+    </div>
+  </main>
+
+  <script src="catalogo.js"></script>
+</body>
+</html>

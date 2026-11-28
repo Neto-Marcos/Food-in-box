@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Food in Box - Cardápio</title>
+  <link rel="stylesheet" href="cardapio.css">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Sora:wght@600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+  <!-- Topo com botão de voltar -->
+  <header class="topbar">
+    <a href="catalogo.html" class="btn-voltar">← Voltar</a>
+    <h1 class="brand">Food <span>in Box</span></h1>
+  </header>
+
+  <main class="conteudo">
+    <!-- Informações do Restaurante -->
+    <section class="restaurante-info">
+      <div class="restaurante-icone">🍛</div>
+      <div>
+        <h2 id="nomeRestaurante">Sabor do Sertão</h2>
+        <p class="detalhe">Almoço • Setor Laranja • Box 120</p>
+        <p class="avaliacao">⭐ 4.9 • ⏱ 15-25 min • Entrega R$ 3,00</p>
+      </div>
+    </section>
+
+    <!-- Lista de Pratos -->
+    <h3 class="titulo-secao">Cardápio</h3>
+
+    <div class="lista-pratos">
+      <article class="prato" data-nome="Baião de Dois com Carne de Sol" data-preco="24.90">
+        <div class="prato-info">
+          <h4>Baião de Dois com Carne de Sol</h4>
+          <p class="prato-desc">Arroz, feijão verde, queijo coalho e carne de sol na nata.</p>
+          <span class="prato-preco">R$ 24,90</span>
+        </div>
+        <button class="btn-add">+ Adicionar</button>
+      </article>
+
+      <article class="prato" data-nome="PF de Frango Grelhado" data-preco="18.00">
+        <div class="prato-info">
+          <h4>PF de Frango Grelhado</h4>
+          <p class="prato-desc">Arroz, feijão, macarrão, salada fresca e filé de frango.</p>
+          <span class="prato-preco">R$ 18,00</span>
+        </div>
+        <button class="btn-add">+ Adicionar</button>
+      </article>
+
+      <article class="prato" data-nome="Suco de Cajá 500ml" data-preco="7.50">
+        <div class="prato-info">
+          <h4>Suco de Cajá 500ml</h4>
+          <p class="prato-desc">Natural, gelado e feito na hora.</p>
+          <span class="prato-preco">R$ 7,50</span>
+        </div>
+        <button class="btn-add">+ Adicionar</button>
+      </article>
+
+      <article class="prato" data-nome="Pudim de Leite" data-preco="8.00">
+        <div class="prato-info">
+          <h4>Pudim de Leite</h4>
+          <p class="prato-desc">Fatia generosa com calda de caramelo.</p>
+          <span class="prato-preco">R$ 8,00</span>
+        </div>
+        <button class="btn-add">+ Adicionar</button>
+      </article>
+    </div>
+  </main>
+
+  <!-- Barra fixa do Carrinho na parte de baixo -->
+  <footer class="barra-carrinho" id="barraCarrinho">
+    <div class="carrinho-info">
+      <span id="qtdItens">0 itens</span>
+      <strong id="valorTotal">R$ 0,00</strong>
+    </div>
+    <button class="btn-finalizar" id="btnFinalizar">Finalizar Pedido</button>
+  </footer>
+
+  <script src="cardapio.js"></script>
+</body>
+</html>
