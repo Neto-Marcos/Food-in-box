@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Food in Box - Criar Conta</title>
+  <link rel="stylesheet" href="style.css">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Sora:wght@600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+  <main class="container container-wide">
+    <section class="login-card">
+      <header class="card-header">
+        <h1 class="brand">Food <span>in Box</span></h1>
+        <p class="subtitle">Crie sua conta no Moda Center</p>
+      </header>
+
+      <!-- Escolha do Perfil -->
+      <div class="perfil-tabs">
+        <button type="button" class="tab-btn active" id="tabCliente">🛍️ Sou Cliente</button>
+        <button type="button" class="tab-btn" id="tabRestaurante">🍽️ Sou Restaurante</button>
+      </div>
+
+      <form id="cadastroForm">
+        <div class="form-row">
+          <div class="input-group">
+            <label for="nome" id="labelNome">Nome completo ou do Box</label>
+            <input type="text" id="nome" placeholder="Ex: Maria Modas" required>
+          </div>
+
+          <div class="input-group">
+            <label for="telefone">WhatsApp</label>
+            <input type="tel" id="telefone" placeholder="(81) 99999-9999" required>
+          </div>
+        </div>
+
+        <div class="form-row">
+          <div class="input-group">
+            <label for="email">E-mail</label>
+            <input type="email" id="email" placeholder="seu@email.com" required>
+          </div>
+
+          <div class="input-group">
+            <label for="setor">Setor no Moda Center</label>
+            <select id="setor" required>
+              <option value="">Selecione o setor</option>
+              <option value="Laranja">🟠 Setor Laranja</option>
+              <option value="Azul">🔵 Setor Azul</option>
+              <option value="Verde">🟢 Setor Verde</option>
+              <option value="Vermelho">🔴 Setor Vermelho</option>
+              <option value="Amarelo">🟡 Setor Amarelo</option>
+              <option value="Branco">⚪ Setor Branco</option>
+            </select>
+          </div>
+        </div>
+
+        <div class="form-row">
+          <div class="input-group">
+            <label for="rua">Rua / Bloco</label>
+            <input type="text" id="rua" placeholder="Ex: Rua D" required>
+          </div>
+
+          <div class="input-group">
+            <label for="box" id="labelBox">Nº do Box</label>
+            <input type="text" id="box" placeholder="Ex: 184" required>
+          </div>
+        </div>
+
+        <div class="input-group">
+          <label for="senha">Crie uma senha</label>
+          <input type="password" id="senha" placeholder="Mínimo 6 caracteres" minlength="6" required>
+        </div>
+
+        <p id="mensagemCadastro" class="mensagem"></p>
+
+        <button type="submit" class="btn-primary" id="btnCadastrar">Criar Conta</button>
+      </form>
+
+      <footer class="card-footer">
+        <p>Já tem conta? <a href="index.html">Voltar para o Login</a></p>
+      </footer>
+    </section>
+  </main>
+
+  <script src="cadastro.js"></script>
+</body>
+</html>
